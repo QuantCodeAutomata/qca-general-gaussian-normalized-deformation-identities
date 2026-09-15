@@ -1,0 +1,4 @@
+surface,sigma_ref,a_loc2_analytic_y0,a_loc2_residual_vs_analytic,pde_max_residual,pde_rms_residual,min_Lq,pass_lv,pass_calendar,sigma_loc2_residual,three_routes_r1_r2,pass_three_routes,min_sigma_loc2
+bachelier_benchmark,0.3,0.06,7.958078640513122e-13,9.71445146547012e-17,8.215516065486153e-18,-10.0,True,True,,,,
+black_benchmark,0.2,,,0.003640678315382742,0.00010622033613119713,,True,,6.938893903907228e-18,6.938893903907228e-18,True,
+black_reconstructed,,,,0.006073744375193119,0.0005799133998959726,,True,,,2.0816681711721685e-17,True,0.026967526691374057

@@ -1,0 +1,14 @@
+{
+  "c0.25": {
+    "eta_formula_residual": 7.275957614183426e-12,
+    "pass": true
+  },
+  "c0.5": {
+    "eta_formula_residual": 3.637978807091713e-12,
+    "pass": true
+  },
+  "c0.75": {
+    "eta_formula_residual": 7.275957614183426e-12,
+    "pass": true
+  }
+}

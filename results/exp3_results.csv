@@ -1,0 +1,5 @@
+test,h_Q_residual,h_S_residual,BF_residual,pass,eta_residual,min_v,min_dk_db,mills_upper_viol,M_b_min,ode_success,eta_recovery_max_res,bk_mb_vs_BF,ak_ma_vs_BF
+constant_vol_benchmark,7.771561172376096e-16,8.881784197001252e-16,0.0,True,,,,,,,,,
+direct_one_coord,,,,True,0.0,0.1800134140052192,0.17476005741836764,,,,,,
+ode_reconstruction,,,,True,,,,0.0,0.8786938680576694,True,5.410914473424899e-08,,
+density_identity,,,,True,,,,,,,,2.6645352591003757e-15,2.6645352591003757e-15
